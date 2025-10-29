@@ -15,3 +15,13 @@ To build, train, and evaluate a neural network model capable of correctly identi
 **Test images:** 10,000
 
 Each image represents a handwritten digit (0–9)
+
+**📊 Model Performance**
+
+**Metric**	        **Training**	     **Testing**
+
+**Accuracy**        	97.6%	              97.2%
+
+**Loss**              0.075             	0.09
+
+✅ The model generalizes well on unseen data with minimal overfitting.
